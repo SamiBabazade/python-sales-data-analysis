@@ -1,0 +1,41 @@
+order_id,order_date,product,category,quantity,unit_price,region
+1001,2026-01-03,Laptop,Electronics,2,1200,Baku
+1002,2026-01-05,Headphones,Electronics,5,80,Ganja
+1003,2026-01-08,Desk,Furniture,1,250,Baku
+1004,2026-01-11,Office Chair,Furniture,3,140,Sumqayit
+1005,2026-01-14,Keyboard,Electronics,4,45,Shaki
+1006,2026-01-17,Monitor,Electronics,2,320,Baku
+1007,2026-01-20,Notebook,Stationery,20,3,Ganja
+1008,2026-01-23,Pen Set,Stationery,15,6,Sumqayit
+1009,2026-01-26,Desk,Furniture,2,250,Baku
+1010,2026-01-29,Laptop,Electronics,1,1200,Ganja
+1011,2026-02-02,Headphones,Electronics,7,80,Baku
+1012,2026-02-05,Office Chair,Furniture,2,140,Shaki
+1013,2026-02-08,Keyboard,Electronics,6,45,Sumqayit
+1014,2026-02-11,Monitor,Electronics,3,320,Baku
+1015,2026-02-14,Notebook,Stationery,30,3,Ganja
+1016,2026-02-17,Pen Set,Stationery,10,6,Baku
+1017,2026-02-20,Laptop,Electronics,2,1200,Sumqayit
+1018,2026-02-23,Desk,Furniture,1,250,Shaki
+1019,2026-02-26,Headphones,Electronics,4,80,Baku
+1020,2026-03-01,Office Chair,Furniture,5,140,Ganja
+1021,2026-03-04,Keyboard,Electronics,8,45,Baku
+1022,2026-03-07,Monitor,Electronics,2,320,Sumqayit
+1023,2026-03-10,Notebook,Stationery,25,3,Shaki
+1024,2026-03-13,Pen Set,Stationery,12,6,Baku
+1025,2026-03-16,Laptop,Electronics,1,1200,Ganja
+1026,2026-03-19,Desk,Furniture,3,250,Baku
+1027,2026-03-22,Headphones,Electronics,6,80,Sumqayit
+1028,2026-03-25,Office Chair,Furniture,2,140,Baku
+1029,2026-03-28,Keyboard,Electronics,5,45,Shaki
+1030,2026-03-31,Monitor,Electronics,4,320,Ganja
+1031,2026-04-03,Notebook,Stationery,40,3,Baku
+1032,2026-04-06,Pen Set,Stationery,18,6,Sumqayit
+1033,2026-04-09,Laptop,Electronics,2,1200,Baku
+1034,2026-04-12,Desk,Furniture,1,250,Ganja
+1035,2026-04-15,Headphones,Electronics,3,80,Shaki
+1036,2026-04-18,Office Chair,Furniture,,140,Baku
+1037,2026-04-21,Keyboard,Electronics,7,45,
+1038,2026-04-24,Monitor,Electronics,2,320,Sumqayit
+1039,2026-04-27,Notebook,Stationery,15,3,Baku
+1040,2026-04-30,Pen Set,Stationery,10,6,Ganja
